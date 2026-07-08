@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+#main {
+    position: sticky;
+    top: 0;
+    z-index: 999; /* যাতে অন্যান্য element-এর উপরে থাকে */
+}
+nav {
+  background-color: rgba(163, 73, 8, 0.471);
+}
+#banner #carouselExampleInterval {
+  height: 75vh;
+  overflow: hidden;
+}
+#banner #carouselExampleInterval .carousel-item img {
+  width: 100%;
+  height: 75vh;
+}
+main button {
+  border-radius: 30px !important;
+}
+#bred {
+  background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 15vh;
+  justify-content: center;
+  align-content: center;
+}
+#bred a {
+  text-decoration: none;
+  color: rgb(206, 113, 8);
+}
+.gradient-custom-3 {
+  /* fallback for old browsers */
+  background: #84fab0;
+
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: -webkit-linear-gradient(
+    to right,
+    rgba(132, 250, 176, 0.5),
+    rgba(143, 211, 244, 0.5)
+  );
+
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  background: linear-gradient(
+    to right,
+    rgba(132, 250, 176, 0.5),
+    rgba(143, 211, 244, 0.5)
+  );
+}
+.gradient-custom-4 {
+  /* fallback for old browsers */
+  background: #84fab0;
+
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: -webkit-linear-gradient(
+    to right,
+    rgba(132, 250, 176, 1),
+    rgba(143, 211, 244, 1)
+  );
+
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  background: linear-gradient(
+    to right,
+    rgba(132, 250, 176, 1),
+    rgba(143, 211, 244, 1)
+  );
+}
